@@ -1,0 +1,13 @@
+{
+  "info": {"name": "SkyCast Flask Backend", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"},
+  "item": [
+    {"name":"Status","request":{"method":"GET","url":"{{baseUrl}}/api/status"}},
+    {"name":"Register","request":{"method":"POST","header":[{"key":"Content-Type","value":"application/json"}],"url":"{{baseUrl}}/api/auth/register","body":{"mode":"raw","raw":"{\"name\":\"Demo\",\"email\":\"demo@example.com\",\"password\":\"Password123\"}"}}},
+    {"name":"Login","request":{"method":"POST","header":[{"key":"Content-Type","value":"application/json"}],"url":"{{baseUrl}}/api/auth/login","body":{"mode":"raw","raw":"{\"email\":\"demo@example.com\",\"password\":\"Password123\"}"}}},
+    {"name":"Predict Multipart","request":{"method":"POST","header":[{"key":"Authorization","value":"Bearer {{token}}"}],"url":"{{baseUrl}}/api/predict","body":{"mode":"formdata","formdata":[{"key":"image","type":"file","src":"/path/to/weather.jpg"}]}}},
+    {"name":"Songs","request":{"method":"GET","url":"{{baseUrl}}/api/songs"}},
+    {"name":"Songs By Weather","request":{"method":"GET","url":"{{baseUrl}}/api/songs/weather/Rainy"}},
+    {"name":"History","request":{"method":"GET","header":[{"key":"Authorization","value":"Bearer {{token}}"}],"url":"{{baseUrl}}/api/history"}}
+  ],
+  "variable": [{"key":"baseUrl","value":"http://localhost:5000"},{"key":"token","value":""}]
+}

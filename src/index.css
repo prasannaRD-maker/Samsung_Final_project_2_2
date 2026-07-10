@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+.serif {
+  font-family: 'Playfair Display', serif;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(15, 23, 42, 0.15);
+  box-shadow: 0 10px 30px -5px rgba(148, 163, 184, 0.15), 0 4px 12px -2px rgba(148, 163, 184, 0.08);
+}
+
+/* Thin light black border for sleek card structures */
+.border-thin-black {
+  border: 1px solid rgba(15, 23, 42, 0.14) !important;
+}
+
+.camera-gradient {
+  background: linear-gradient(135deg, #F0F9FF 0%, #E0F2FE 100%);
+}
+
+.accent-glow {
+  box-shadow: 0 0 20px rgba(14, 165, 233, 0.2);
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #F8FAFC;
+  color: #334155;
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(224, 242, 254, 0.4) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(238, 242, 255, 0.4) 0px, transparent 50%);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  z-index: -1;
+  background-image: radial-gradient(rgba(56, 189, 248, 0.4) 2px, transparent 2px);
+  background-size: 40px 40px;
+  animation: moveDots 30s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes moveDots {
+  0% {
+    background-position: 0px 0px;
+  }
+  100% {
+    background-position: 400px 400px;
+  }
+}
+
+/* Smooth custom soundwave animation */
+@keyframes wave-bounce {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-soundwave {
+  animation: wave-bounce 1.2s ease-in-out infinite;
+}
+
+/* Light blue glowing border on hover */
+.hover-glow-blue {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hover-glow-blue:hover {
+  border-color: #38bdf8 !important; /* Tailwind sky-400 */
+  box-shadow: 0 0 16px rgba(56, 189, 248, 0.45) !important;
+}
+
+/* Delay modifiers for soundwave bars */
+.animation-delay-100 {
+  animation-delay: 0.1s;
+}
+.animation-delay-200 {
+  animation-delay: 0.2s;
+}
+.animation-delay-300 {
+  animation-delay: 0.3s;
+}
+.animation-delay-400 {
+  animation-delay: 0.4s;
+}
+.animation-delay-500 {
+  animation-delay: 0.5s;
+}
+

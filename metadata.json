@@ -1,0 +1,6 @@
+{
+  "name": "Meteorological Classification Engine",
+  "description": "ResNet-50 and Gemini-powered real-time meteorological image classification with camera capture, file upload, and spoken analysis.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

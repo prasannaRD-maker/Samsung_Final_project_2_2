@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: skycast
+    env: python
+    buildCommand: "./build.sh"
+    startCommand: "gunicorn -w 4 -b 0.0.0.0:$PORT --chdir backend app:app"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: NODE_VERSION
+        value: 18.17.0
